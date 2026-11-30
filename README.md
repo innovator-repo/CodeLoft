@@ -16,7 +16,7 @@ source of truth for the product and all of its Salesforce (SFDX) code.
 ## Decisions (v1)
 
 LWC shell, plain-JS core, CodeMirror 6, Apex service layer, no React, production read-only
-and enforced server-side. See [docs/PLAN.md](docs/PLAN.md) and [docs/STATUS.md](docs/STATUS.md).
+and enforced server-side. See [docs/CodeLoft-Plan-v2.md](docs/CodeLoft-Plan-v2.md) and [docs/STATUS.md](docs/STATUS.md).
 
 ## Develop
 
