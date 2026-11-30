@@ -1,0 +1,20 @@
+{
+  "name": "codeloft",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Code Loft: in-org development studio for Salesforce",
+  "scripts": {
+    "test:core": "node --test core/test/*.test.js",
+    "test:unit": "sfdx-lwc-jest --passWithNoTests -- --silent",
+    "lint": "eslint --no-error-on-unmatched-pattern core force-app/main/default/lwc",
+    "prettier": "prettier --write \"**/*.{js,json,md,yml,html,css}\"",
+    "prettier:verify": "prettier --check \"**/*.{js,json,md,yml,html,css}\""
+  },
+  "devDependencies": {
+    "@lwc/eslint-plugin-lwc": "^2.0.0",
+    "@salesforce/eslint-config-lwc": "^3.7.0",
+    "@salesforce/sfdx-lwc-jest": "^7.0.0",
+    "eslint": "^8.57.0",
+    "prettier": "^3.3.0"
+  }
+}

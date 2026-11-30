@@ -1,0 +1,6 @@
+node_modules
+force-app/main/default/staticresources
+*.cls
+*.trigger
+*.xml
+package-lock.json
