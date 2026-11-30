@@ -4,8 +4,9 @@
   "version": "0.1.0",
   "description": "Code Loft: in-org development studio for Salesforce",
   "scripts": {
+    "build:core": "node scripts/build-core.mjs",
     "test:core": "node --test core/test/*.test.js",
-    "test:unit": "sfdx-lwc-jest --passWithNoTests -- --silent",
+    "test:unit": "sfdx-lwc-jest -- --silent --passWithNoTests",
     "lint": "eslint --no-error-on-unmatched-pattern core force-app/main/default/lwc",
     "prettier": "prettier --write \"**/*.{js,json,md,yml,html,css}\"",
     "prettier:verify": "prettier --check \"**/*.{js,json,md,yml,html,css}\""

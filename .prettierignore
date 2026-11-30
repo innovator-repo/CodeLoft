@@ -4,3 +4,5 @@ force-app/main/default/staticresources
 *.trigger
 *.xml
 package-lock.json
+force-app/main/default/lwc/codeloftApp/loftCore.js
+force-app/**/*.html
