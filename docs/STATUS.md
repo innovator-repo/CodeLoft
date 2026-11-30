@@ -32,3 +32,22 @@ Also [VERIFY]: org-type values in `isProductionOrg`, and the API version 65.0 ch
 
 Apex read service (ApexClass/Trigger/Page list and body), tabs and command palette UI,
 CodeMirror integration, Apex write service (needs the Tooling spike).
+
+## Org validation run, 30 Nov 2026
+
+### Verified on a real org (scratch org, Developer Edition, API 68 instance)
+
+- Full source deploys (dry run, then real deploy).
+- Apex: 10/10 tests pass. Coverage: CodeLoftEnvironment 92%, CodeLoftAudit 93%, CodeLoftSecurity 82%, org-wide 90%.
+- CodeLoft_Admin permission set assigns cleanly.
+- Local: 10 core tests, 3 LWC Jest tests, eslint, prettier.
+
+### Fixes made during validation
+
+- CodeLoft_Setting__mdt fields had no type (deploy failed). Added types: Environment_Mode__c picklist (Auto, Read_Only), three Number fields, two Checkbox fields.
+- CodeLoft_Admin had Delete on CodeLoft_Audit__c without Edit (deploy failed). Removed Delete so audit stays tamper-proof; retention purge will run in system context later.
+- Added Code Loft Lightning tab and app (no entry point existed). Tab and app are visible in all three permission sets.
+
+### Not done yet
+
+- Phase 0 spike items (plan section A4), Apex read/write services, Named Credential setup, editor, setup wizard.

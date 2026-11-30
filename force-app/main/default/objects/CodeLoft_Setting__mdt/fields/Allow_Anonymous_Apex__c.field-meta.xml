@@ -3,5 +3,6 @@
     <fullName>Allow_Anonymous_Apex__c</fullName>
     <fieldManageability>DeveloperControlled</fieldManageability>
     <label>Allow Anonymous Apex</label>
-x
+    <defaultValue>false</defaultValue>
+    <type>Checkbox</type>
 </CustomField>

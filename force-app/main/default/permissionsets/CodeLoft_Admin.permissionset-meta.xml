@@ -3,6 +3,10 @@
     <description>Developer plus settings, environment mode and audit view</description>
     <hasActivationRequired>false</hasActivationRequired>
     <label>Code Loft Admin</label>
+    <applicationVisibilities>
+        <application>CodeLoft</application>
+        <visible>true</visible>
+    </applicationVisibilities>
     <classAccesses>
         <apexClass>CodeLoftEnvironment</apexClass>
         <enabled>true</enabled>
@@ -25,11 +29,15 @@
     </customPermissions>
     <objectPermissions>
         <allowCreate>false</allowCreate>
-        <allowDelete>true</allowDelete>
+        <allowDelete>false</allowDelete>
         <allowEdit>false</allowEdit>
         <allowRead>true</allowRead>
         <modifyAllRecords>false</modifyAllRecords>
         <object>CodeLoft_Audit__c</object>
         <viewAllRecords>true</viewAllRecords>
     </objectPermissions>
+    <tabSettings>
+        <tab>CodeLoft</tab>
+        <visibility>Visible</visibility>
+    </tabSettings>
 </PermissionSet>

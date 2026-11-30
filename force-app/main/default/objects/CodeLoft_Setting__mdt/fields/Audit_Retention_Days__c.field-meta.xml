@@ -3,5 +3,9 @@
     <fullName>Audit_Retention_Days__c</fullName>
     <fieldManageability>DeveloperControlled</fieldManageability>
     <label>Audit Retention Days</label>
-x
+    <precision>6</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <type>Number</type>
+    <unique>false</unique>
 </CustomField>

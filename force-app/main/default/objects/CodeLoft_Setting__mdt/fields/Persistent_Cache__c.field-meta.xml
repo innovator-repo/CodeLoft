@@ -3,5 +3,6 @@
     <fullName>Persistent_Cache__c</fullName>
     <fieldManageability>DeveloperControlled</fieldManageability>
     <label>Persistent Cache</label>
-x
+    <defaultValue>true</defaultValue>
+    <type>Checkbox</type>
 </CustomField>

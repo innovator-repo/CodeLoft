@@ -3,6 +3,10 @@
     <description>Viewer plus edit, save, run tests. Anonymous Apex is a separate grant.</description>
     <hasActivationRequired>false</hasActivationRequired>
     <label>Code Loft Developer</label>
+    <applicationVisibilities>
+        <application>CodeLoft</application>
+        <visible>true</visible>
+    </applicationVisibilities>
     <classAccesses>
         <apexClass>CodeLoftEnvironment</apexClass>
         <enabled>true</enabled>
@@ -20,4 +24,8 @@
         <name>CodeLoft_Edit</name>
     </customPermissions>
 
+    <tabSettings>
+        <tab>CodeLoft</tab>
+        <visibility>Visible</visibility>
+    </tabSettings>
 </PermissionSet>

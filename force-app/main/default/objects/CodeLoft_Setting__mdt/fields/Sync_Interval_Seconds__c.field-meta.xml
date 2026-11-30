@@ -3,5 +3,9 @@
     <fullName>Sync_Interval_Seconds__c</fullName>
     <fieldManageability>DeveloperControlled</fieldManageability>
     <label>Sync Interval Seconds</label>
-x
+    <precision>6</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <type>Number</type>
+    <unique>false</unique>
 </CustomField>

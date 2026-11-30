@@ -3,5 +3,14 @@
     <fullName>Environment_Mode__c</fullName>
     <fieldManageability>DeveloperControlled</fieldManageability>
     <label>Environment Mode</label>
-x
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value><fullName>Auto</fullName><default>true</default><label>Auto</label></value>
+            <value><fullName>Read_Only</fullName><default>false</default><label>Read Only</label></value>
+        </valueSetDefinition>
+    </valueSet>
 </CustomField>

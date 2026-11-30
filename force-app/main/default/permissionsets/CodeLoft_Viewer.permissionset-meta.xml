@@ -3,6 +3,10 @@
     <description>Open, search and read code and logs</description>
     <hasActivationRequired>false</hasActivationRequired>
     <label>Code Loft Viewer</label>
+    <applicationVisibilities>
+        <application>CodeLoft</application>
+        <visible>true</visible>
+    </applicationVisibilities>
     <classAccesses>
         <apexClass>CodeLoftEnvironment</apexClass>
         <enabled>true</enabled>
@@ -17,4 +21,8 @@
     </classAccesses>
 
 
+    <tabSettings>
+        <tab>CodeLoft</tab>
+        <visibility>Visible</visibility>
+    </tabSettings>
 </PermissionSet>
