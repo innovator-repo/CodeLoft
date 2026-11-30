@@ -1,0 +1,17 @@
+<template>
+    <div class="shell" data-theme={theme}>
+        <nav class="activity" aria-label="Activity bar"></nav>
+        <aside class="explorer" aria-label="Explorer">
+            <input class="search" type="search" placeholder="Go to file (Ctrl+P)" aria-label="Search files" onkeyup={handleSearch} />
+            <ul class="list">
+                <template for:each={results} for:item="r">
+                    <li key={r.id} class="row">{r.name}</li>
+                </template>
+            </ul>
+        </aside>
+        <main class="editor" aria-label="Editor"></main>
+        <footer class="status">
+            <span class={envClass} data-id="env">{envLabel}</span>
+        </footer>
+    </div>
+</template>

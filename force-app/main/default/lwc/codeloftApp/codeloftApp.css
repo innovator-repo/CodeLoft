@@ -1,0 +1,69 @@
+@import 'c/codeloftTokens';
+
+.shell {
+  display: grid;
+  grid-template: 'a e m' 1fr 'f f f' 24px / 48px 260px 1fr;
+  height: 100%;
+  background: var(--cl-surface-0);
+  color: var(--cl-text);
+  font-family: var(--cl-font-ui);
+}
+.activity {
+  grid-area: a;
+  background: var(--cl-surface-1);
+  border-right: 1px solid var(--cl-border);
+}
+.explorer {
+  grid-area: e;
+  background: var(--cl-surface-1);
+  border-right: 1px solid var(--cl-border);
+  padding: 8px;
+}
+.editor {
+  grid-area: m;
+  font-family: var(--cl-font-code);
+}
+.status {
+  grid-area: f;
+  background: var(--cl-surface-2);
+  border-top: 1px solid var(--cl-border);
+  padding: 0 8px;
+  display: flex;
+  align-items: center;
+}
+.search {
+  width: 100%;
+  background: var(--cl-surface-2);
+  color: var(--cl-text);
+  border: 1px solid var(--cl-border);
+  border-radius: var(--cl-radius-sm);
+  padding: 4px 8px;
+}
+.search:focus {
+  outline: 2px solid var(--cl-accent);
+}
+.list {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+}
+.row {
+  padding: 4px 8px;
+  border-radius: var(--cl-radius-sm);
+  transition: background var(--cl-motion);
+}
+.row:hover {
+  background: var(--cl-surface-2);
+}
+.badge {
+  border-radius: var(--cl-radius-sm);
+  padding: 0 8px;
+  font-size: 12px;
+  color: #0b0f17;
+}
+.badge-rw {
+  background: var(--cl-success);
+}
+.badge-ro {
+  background: var(--cl-error);
+}

@@ -1,0 +1,48 @@
+/* Code Loft design tokens. Import from a component stylesheet: @import 'c/codeloftTokens'; */
+:host {
+  --cl-surface-0: #0b0f17;
+  --cl-surface-1: #111826;
+  --cl-surface-2: #18212f;
+  --cl-border: #243044;
+  --cl-text: #e6eaf2;
+  --cl-text-2: #9aa6ba;
+  --cl-accent: #5b8cff;
+  --cl-success: #3dd68c;
+  --cl-warning: #f5b94a;
+  --cl-error: #ff6b6b;
+  --cl-radius-sm: 6px;
+  --cl-radius-md: 10px;
+  --cl-space: 4px;
+  --cl-motion: 150ms ease-out;
+  --cl-font-ui: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --cl-font-code: 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace;
+}
+
+:host([data-theme='daylight']) {
+  --cl-surface-0: #ffffff;
+  --cl-surface-1: #f4f6fa;
+  --cl-surface-2: #e9edf4;
+  --cl-border: #d3dae6;
+  --cl-text: #141a26;
+  --cl-text-2: #4b5870;
+  --cl-accent: #2f66f0;
+  --cl-success: #14804a;
+  --cl-warning: #9a6700;
+  --cl-error: #c62828;
+}
+
+:host([data-theme='contrast']) {
+  --cl-surface-0: #000000;
+  --cl-surface-1: #000000;
+  --cl-surface-2: #0a0a0a;
+  --cl-border: #ffffff;
+  --cl-text: #ffffff;
+  --cl-text-2: #e0e0e0;
+  --cl-accent: #ffd400;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :host {
+    --cl-motion: 0ms;
+  }
+}
