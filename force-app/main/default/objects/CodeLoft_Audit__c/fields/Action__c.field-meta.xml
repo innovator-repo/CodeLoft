@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Action__c</fullName>
+    <label>Action</label>
+    <required>true</required>
+    <type>Picklist</type>
+    <valueSet><restricted>true</restricted><valueSetDefinition><sorted>false</sorted><value><fullName>Open</fullName><default>false</default><label>Open</label></value><value><fullName>Save</fullName><default>false</default><label>Save</label></value><value><fullName>Delete</fullName><default>false</default><label>Delete</label></value><value><fullName>Run</fullName><default>false</default><label>Run</label></value><value><fullName>Test</fullName><default>false</default><label>Test</label></value><value><fullName>Setting</fullName><default>false</default><label>Setting</label></value></valueSetDefinition></valueSet>
+</CustomField>
